@@ -81,6 +81,10 @@ Improve energy optimization model
 👨‍💻 Author
 Gaurav Singh Bhakuni
 B.Tech CSE | Lovely Professional University
+Arman Malik
+B.Tech CSE | Lovely Professional University
+Vansh Ohlan
+B.Tech CSE | Lovely Professional University
 
 📜 License
 This project is for academic purposes.
