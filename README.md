@@ -15,6 +15,7 @@ Turnaround Time
 CPU Utilization
 Energy Consumption
 To design an energy-aware scheduler
+
 ⚙️ Features
 ✅ Multiple scheduling algorithms:
 First Come First Serve (FCFS)
@@ -25,7 +26,61 @@ Round Robin (RR)
 ✅ Real-time process simulation
 ✅ Visualization of scheduling (Gantt Chart / Timeline)
 ✅ Performance comparison between algorithms
+
 🛠️ Tech Stack
 Frontend: React.js (if used) / HTML, CSS
 Backend / Logic: C / C++ / Java / JavaScript (choose yours)
 Tools: VS Code, Git
+
+📂 Project Structure
+/project-root
+│── src/
+│   ├── scheduler/
+│   ├── components/
+│   ├── utils/
+│── public/
+│── README.md
+│── package.json (if React)
+
+🚀 How to Run
+If using C/C++:
+gcc scheduler.c -o scheduler
+./scheduler
+If using Java:
+javac Main.java
+java Main
+If using React:
+npm install
+npm start
+
+📊 Sample Input
+Process	Arrival Time	Burst Time	Priority
+P1	0	5	2
+P2	1	3	1
+
+📈 Output
+Gantt Chart
+Average Waiting Time
+Average Turnaround Time
+CPU Utilization
+Energy Consumption Metrics
+
+🧠 Concepts Used
+Process Scheduling
+CPU Scheduling Algorithms
+Deadlock (optional if included)
+Memory Management (if included)
+Energy-aware computing
+
+🔍 Future Improvements
+Add GUI visualization dashboard
+Implement Multi-Level Queue Scheduling
+Add real-time system simulation
+Improve energy optimization model
+
+👨‍💻 Author
+Gaurav Singh Bhakuni
+B.Tech CSE | Lovely Professional University
+
+📜 License
+This project is for academic purposes.
